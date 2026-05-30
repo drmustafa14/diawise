@@ -1,0 +1,21 @@
+{
+  "short_name": "DiaWise AI",
+  "name": "DiaWise AI Diabetes Management & Coach",
+  "icons": [
+    {
+      "src": "/tanstack-circle-logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/tanstack-circle-logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#0d9488",
+  "display": "standalone",
+  "orientation": "portrait"
+}
